@@ -1,0 +1,51 @@
+                                                   The Jenner System            09:45 Wednesday, December 16, 2026     1
+
+                                                  Job
+                                           Obs    Code      Gender    Salary
+
+                                            1     Pilot1    Female     61000
+                                            2     Pilot1    Male       59500
+                                            3     Pilot1    Male       62500
+                                            4     Pilot2    Female     78000
+                                            5     Pilot2    Male       80500
+                                            6     Pilot2    Female     76500
+                                            7     Pilot3    Male       99000
+                                            8     Pilot3    Female    104500
+                                            9     Pilot3    Male      101000
+
+
+                                             List Report of Pilot Salaries      09:45 Wednesday, December 16, 2026     2
+
+                                         Job Title   Gender      Annual Salary
+                                         PT1         F                 $61,000
+                                                     M                 $59,500
+                                                                       $62,500
+                                         PT2         F                 $76,500
+                                                                       $78,000
+                                                     M                 $80,500
+                                         PT3         F                $104,500
+                                                     M                 $99,000
+                                                                      $101,000
+
+                                             List Report of Pilot Salaries      09:45 Wednesday, December 16, 2026     3
+                                            Summary Report of Pilot Salaries
+
+                                      Job Title   Gender       Mean Annual Salary
+                                      -------------------------------------------
+                                      PT1         F                    $61,000.00
+                                                  M                    $61,000.00
+                                      ----------            ---------------------
+                                      PT1                              $61,000.00
+                                      ----------            ---------------------
+                                      PT2         F                    $77,250.00
+                                                  M                    $80,500.00
+                                      ----------            ---------------------
+                                      PT2                              $78,333.33
+                                      ----------            ---------------------
+                                      PT3         F                   $104,500.00
+                                                  M                   $100,000.00
+                                      ----------            ---------------------
+                                      PT3                             $101,500.00
+                                      ----------            ---------------------
+                                                                       $80,277.78
+                                                            ---------------------

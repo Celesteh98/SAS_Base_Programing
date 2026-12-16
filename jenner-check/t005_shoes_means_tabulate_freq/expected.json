@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-12-16T09:45:44.480946Z",
+  "_captured_run_id": "r_4213818255a54aa1a5627b9f7d6aa40b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.SHOES has 25 observations and 7 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

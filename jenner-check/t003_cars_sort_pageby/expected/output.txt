@@ -1,0 +1,115 @@
+                                                   The Jenner System            09:45 Wednesday, December 16, 2026     1
+
+                                    Drive               Engine                      MPG_   MPG_
+Obs Make   Model      Type   Origin Train  MSRP Invoice  Size  Cylinders Horsepower City Highway Weight Wheelbase Length
+
+  1 Make B R876 SUV   SUV    Europe All   34790  31658    3.9      8         281     16     24    4985     106      195
+  2 Make B A962 SUV   SUV    Europe All   43665  40171    4.2      8         264     13     17    5245     105      178
+  3 Make A S925 SUV   SUV    Asia   All   32550  29295    4.5      8         201     17     23    3930     110      196
+  4 Make A G839 SUV   SUV    Asia   Front 41670  37086    4.2      8         309     12     22    5260     111      175
+  5 Make C A964 4dr   Sedan  Europe Rear  20690  18414    2.6      6         195     19     33    3050     100      185
+  6 Make C E752 4dr   Sedan  Europe All   22150  20378    2.7      6         172     25     28    3515     108      174
+  7 Make C E792 4dr   Sedan  Europe Front 23935  22020    2.6      6         190     25     30    2975     102      181
+  8 Make C A494 4dr   Sedan  Europe Front 26300  23407    2.4      6         199     19     32    3400     111      188
+  9 Make C E322 4dr   Sedan  Europe Front 29545  27181    2.3      6         168     25     29    3785     101      197
+ 10 Make B C113 4dr   Sedan  Europe All   20670  18189    2.6      6         161     19     32    3570     108      185
+ 11 Make B S457 4dr   Sedan  Europe Front 21400  19688    2.6      6         197     22     30    3260     104      180
+ 12 Make B G801 4dr   Sedan  Europe Front 22130  20138    2.7      6         233     25     27    2950     104      175
+ 13 Make B V715 4dr   Sedan  Europe Front 23035  20731    3.0      6         170     21     26    3375     105      192
+ 14 Make B G841 4dr   Sedan  Europe Front 23910  21758    2.5      6         225     18     29    2875     109      182
+ 15 Make B V285 4dr   Sedan  Europe Rear  24640  22176    2.6      6         166     21     27    3645     106      177
+ 16 Make B M199 4dr   Sedan  Europe Rear  25550  22739    2.9      6         198     24     33    3610     107      194
+ 17 Make B C543 4dr   Sedan  Europe Front 26275  23122    2.9      6         165     19     31    3300     103      189
+ 18 Make B S927 4dr   Sedan  Europe Front 28790  26486    2.8      6         193     23     30    2910     109      191
+ 19 Make B G371 4dr   Sedan  Europe Front 29520  26863    2.9      6         229     18     28    3685     105      197
+ 20 Make B M629 4dr   Sedan  Europe Front 31155  27727    2.7      6         202     24     32    3335     106      197
+ 21 Make B V755 4dr   Sedan  Europe Front 32035  28831    2.2      6         162     21     28    2835     110      174
+ 22 Make A E162 4dr   Sedan  Asia   Front 20645  18993    2.5      6         196     20     31    3470     104      174
+ 23 Make A T506 4dr   Sedan  Asia   Front 21375  19451    2.6      6         232     23     29    3160     100      181
+ 24 Make A A764 4dr   Sedan  Asia   Front 23010  20478    2.9      6         231     21     33    3275     109      193
+ 25 Make A K890 4dr   Sedan  Asia   Front 23890  21501    2.5      6         165     19     28    2770     105      183
+ 26 Make A A334 4dr   Sedan  Asia   Rear  24620  21911    2.6      6         227     21     26    3545     102      178
+ 27 Make A R248 4dr   Sedan  Asia   All   25525  22462    2.8      6         164     25     33    3505     103      195
+ 28 Make A E592 4dr   Sedan  Asia   Front 26255  24154    2.9      6         200     20     30    3195     111      190
+ 29 Make A R718 4dr   Sedan  Asia   Front 27135  23878    2.5      6         160     25     33    3780     103      180
+ 30 Make A T976 4dr   Sedan  Asia   Front 28770  26180    2.8      6         228     23     30    2810     105      192
+ 31 Make A K420 4dr   Sedan  Asia   Rear  29500  26550    2.9      6         169     18     27    3585     101      186
+ 32 Make A R678 4dr   Sedan  Asia   Front 31135  27398    3.2      8         168     24     32    3235     110      198
+ 33 Make A A804 4dr   Sedan  Asia   Front 32010  28488    2.8      6         223     22     27    2735     102      174
+ 34 Make B E594 2dr   Sports Europe Rear  38995  34705    3.7      8         348     15     23    3675      96      187
+ 35 Make B R680 2dr   Sports Europe Rear  56875  51187    3.4      8         356     20     25    3470      95      169
+ 36 Make A V557 2dr   Sports Asia   Rear  43880  40369    3.9      8         326     19     21    3615     101      167
+ 37 Make A G643 2dr   Sports Asia   All   48970  43093    3.6      8         334     16     23    3410     100      175
+ 38 Make A M471 2dr   Sports Asia   Rear  49000  44590    3.6      8         318     15     28    3835     102      184
+ 39 Make B E358 Wagon Wagon  Europe Front 28295  24899    2.7      6         218     19     29    2830     107      185
+ 40 Make A V321 Wagon Wagon  Asia   Front 25180  22913    3.0      6         173     23     27    3210     100      177
+
+
+                                                          Cars                  09:45 Wednesday, December 16, 2026     2
+
+                                                                 Manufacturer
+                        Vehicle                                    suggested     City    Highway
+                         Type      Manufacturer    Model name    retail price     MPG      MPG
+
+                        SUV           Make B       R876 SUV        $34790.00      16        24
+                                      Make B       A962 SUV        $43665.00      13        17
+                                      Make A       S925 SUV        $32550.00      17        23
+                                      Make A       G839 SUV        $41670.00      12        22
+
+                                                          Cars                  09:45 Wednesday, December 16, 2026     3
+
+                                                                 Manufacturer
+                        Vehicle                                    suggested     City    Highway
+                         Type      Manufacturer    Model name    retail price     MPG      MPG
+
+                        Sedan         Make C       A964 4dr        $20690.00      19        33
+                                      Make C       E752 4dr        $22150.00      25        28
+                                      Make C       E792 4dr        $23935.00      25        30
+                                      Make C       A494 4dr        $26300.00      19        32
+                                      Make C       E322 4dr        $29545.00      25        29
+                                      Make B       C113 4dr        $20670.00      19        32
+                                      Make B       S457 4dr        $21400.00      22        30
+                                      Make B       G801 4dr        $22130.00      25        27
+                                      Make B       V715 4dr        $23035.00      21        26
+                                      Make B       G841 4dr        $23910.00      18        29
+                                      Make B       V285 4dr        $24640.00      21        27
+                                      Make B       M199 4dr        $25550.00      24        33
+                                      Make B       C543 4dr        $26275.00      19        31
+                                      Make B       S927 4dr        $28790.00      23        30
+                                      Make B       G371 4dr        $29520.00      18        28
+                                      Make B       M629 4dr        $31155.00      24        32
+                                      Make B       V755 4dr        $32035.00      21        28
+                                      Make A       E162 4dr        $20645.00      20        31
+                                      Make A       T506 4dr        $21375.00      23        29
+                                      Make A       A764 4dr        $23010.00      21        33
+                                      Make A       K890 4dr        $23890.00      19        28
+                                      Make A       A334 4dr        $24620.00      21        26
+                                      Make A       R248 4dr        $25525.00      25        33
+                                      Make A       E592 4dr        $26255.00      20        30
+                                      Make A       R718 4dr        $27135.00      25        33
+                                      Make A       T976 4dr        $28770.00      23        30
+                                      Make A       K420 4dr        $29500.00      18        27
+                                      Make A       R678 4dr        $31135.00      24        32
+                                      Make A       A804 4dr        $32010.00      22        27
+
+                                                          Cars                  09:45 Wednesday, December 16, 2026     4
+
+                                                                 Manufacturer
+                        Vehicle                                    suggested     City    Highway
+                         Type      Manufacturer    Model name    retail price     MPG      MPG
+
+                        Sports        Make B       E594 2dr        $38995.00      15        23
+                                      Make B       R680 2dr        $56875.00      20        25
+                                      Make A       V557 2dr        $43880.00      19        21
+                                      Make A       G643 2dr        $48970.00      16        23
+                                      Make A       M471 2dr        $49000.00      15        28
+
+                                                          Cars                  09:45 Wednesday, December 16, 2026     5
+
+                                                                 Manufacturer
+                        Vehicle                                    suggested     City    Highway
+                         Type      Manufacturer    Model name    retail price     MPG      MPG
+
+                        Wagon         Make B       E358 Wagon      $28295.00      19        29
+                                      Make A       V321 Wagon      $25180.00      23        27
+

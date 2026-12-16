@@ -1,0 +1,44 @@
+                                                   The Jenner System            09:45 Wednesday, December 16, 2026     1
+
+                                             Emp     Last
+                                      Obs    ID      Name      Salary     HireDate
+
+                                       1     E001    Adams      28000    03JAN2015
+                                       2     E002    Brown      39475    14MAR2012
+                                       3     E003    Clark      52000    22JUL2018
+                                       4     E004    Davis      84200    01NOV2009
+                                       5     E005    Evans     120000    30JUN2016
+                                       6     E006    Foster    160725    12FEB2011
+                                       7     E007    Green     190000    05SEP2005
+
+
+                                                    Salary Statement            09:45 Wednesday, December 16, 2026     2
+
+                                            Emp
+                                            ID          Salary        Netpay
+
+                                            E001       $28,000       $24,640
+                                            E002       $39,475       $34,738
+                                            E003       $52,000       $40,560
+                                            E004       $84,200       $65,676
+                                            E005      $120,000       $91,200
+                                            E006      $160,725      $122,151
+                                            E007      $190,000      $129,200
+
+
+                                                      Annual Bonus              09:45 Wednesday, December 16, 2026     3
+
+                                                                          Day
+                                                                           of
+                                                                          the
+                                                 Last                     Week
+                                          Obs    Name           Bonus    Hired
+
+                                           1     Adams      $2,800.00      7
+                                           2     Brown      $3,947.50      4
+                                           3     Clark      $5,200.00      1
+                                           4     Davis      $8,420.00      1
+                                           5     Evans     $12,000.00      5
+                                           6     Foster    $16,072.50      7
+                                           7     Green     $19,000.00      2
+

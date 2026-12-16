@@ -1,0 +1,46 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data producers;
+5           input last $ first $ yrs employer $ dob;
+6           datalines;
+17         ;
+
+NOTE: The data set WORK.PRODUCERS has 10 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18         proc print;
+19         run;
+
+NOTE: There were 10 observations read from the data set WORK.PRODUCERS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         proc print data=producers noobs label;
+22          options date pageno=7;
+23          title1 'Network Producers';
+24          var employer last dob yrs;
+25          label employer='Network'
+26          	   last='Last Name'
+27          	   dob='Birthdate'
+28          	   yrs='Years of Experience';
+29          where yrs >= 10;
+30          format dob mmddyy10.;
+31          sum yrs;
+32         run;
+NOTE: Option PAGENO changed to 7.
+
+NOTE: There were 6 observations read from the data set WORK.PRODUCERS.
+      WHERE yrs>=10;
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

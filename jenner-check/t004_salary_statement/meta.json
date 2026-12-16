@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_salary_statement",
+  "source_file": "Homework2.sas",
+  "source_blob_sha": "b620975510413fec5db830785f7a14c38f294868",
+  "source_commit": "f28460c3e44e52dcc1caa917b0efe94dd1d541bb",
+  "notes": "Homework2 Q3-Q4: tax bracket DATA step, bonus DATA step, PROC DATASETS MODIFY; data1.crew replaced by a 7-row inline mock dataset"
+}

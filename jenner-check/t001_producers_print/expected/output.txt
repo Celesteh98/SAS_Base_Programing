@@ -1,0 +1,30 @@
+                                                   The Jenner System            09:45 Wednesday, December 16, 2026     1
+
+                                  Obs    last        first    yrs    employer     dob
+
+                                    1    Lin         Cara       7      ABC        9437
+                                    2    Moore       Henry     15      CBS        6283
+                                    3    Shah        Chris     12      CBS        7423
+                                    4    Melendez    Tyler      9      NBC        5845
+                                    5    Hart        Erika     11      ABC        7973
+                                    6    Maddox      Sam        5      ABC        9085
+                                    7    Doyle       Cora      31      CBS       -3086
+                                    8    Weber       Laura     10      NBC        7309
+                                    9    Soto        Eddie      2      NBC       10510
+                                   10    Obrien      Lucas     18      CBS        6071
+
+
+                                                   Network Producers            09:45 Wednesday, December 16, 2026     7
+
+                                                Last                     Years of
+                                     Network    Name       Birthdate    Experience
+
+                                       CBS      Moore     03/15/1977        15
+                                       CBS      Shah      04/28/1980        12
+                                       ABC      Hart      10/30/1981        11
+                                       CBS      Doyle     07/21/1951        31
+                                       NBC      Weber     01/05/1980        10
+                                       CBS      Obrien    08/15/1976        18
+                                                                        ==========
+                                                                            97
+

@@ -1,0 +1,162 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data military;
+5           input type & $9. code $ airport $ city $ awards;
+6           datalines;
+15         ;
+
+NOTE: The data set WORK.MILITARY has 8 observations and 5 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16         proc print data=military;
+17         run;
+
+NOTE: There were 8 observations read from the data set WORK.MILITARY.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18
+19         data Airforce(keep=code airport awards)
+20         	 Army
+21         	 Marines(keep=code city)
+22         	 Naval(keep=type code airport);
+23         	set military;
+24         if type='Air Force' then output airforce;
+25         else if type='Army' then output army;
+26         else if type='Marine' then output marines;
+27         else if type='Naval' then output naval;
+28         run;
+
+NOTE: There were 8 observations read from the data set WORK.MILITARY.
+NOTE: The data set WORK.AIRFORCE has 2 observations and 3 variables.
+NOTE: The data set WORK.ARMY has 3 observations and 5 variables.
+NOTE: The data set WORK.MARINES has 1 observations and 2 variables.
+NOTE: The data set WORK.NAVAL has 2 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+29         proc print data=airforce;
+30         run;
+
+NOTE: There were 2 observations read from the data set WORK.AIRFORCE.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+31         proc print data=army;
+32         run;
+
+NOTE: There were 3 observations read from the data set WORK.ARMY.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33         proc print data=marines;
+34         run;
+
+NOTE: There were 1 observations read from the data set WORK.MARINES.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35         proc print data=naval;
+36         run;
+
+NOTE: There were 2 observations read from the data set WORK.NAVAL.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37
+38         data m1;
+39         set military;
+40         AwardsRT=sum(AwardsRT,Awards);
+41         retain;
+42         run;
+
+NOTE: There were 8 observations read from the data set WORK.MILITARY.
+NOTE: The data set WORK.M1 has 8 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+43         proc print data=m1;
+44         run;
+
+NOTE: There were 8 observations read from the data set WORK.M1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45         data m2;
+46         set military;
+47         AwardsRT+Awards;
+48         run;
+
+NOTE: There were 8 observations read from the data set WORK.MILITARY.
+NOTE: The data set WORK.M2 has 8 observations and 6 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+49         proc print data=m2;
+50         run;
+
+NOTE: There were 8 observations read from the data set WORK.M2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+51
+52         proc sort data=military out=military_sort;
+53         	by type;
+54         run;
+NOTE: There were 8 observations read from the data set WORK.MILITARY.
+NOTE: The data set WORK.MILITARY_SORT has 8 observations and 5 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+55         data m3;
+56         	set military_sort;
+57         	by type;
+58         	if first.type then TotalAwards=0;
+59         	TotalAwards+Awards;
+60         	if last.type;
+61         	keep Type TotalAwards;
+62         run;
+
+NOTE: There were 8 observations read from the data set WORK.MILITARY_SORT.
+NOTE: The data set WORK.M3 has 4 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+63         proc print data=m3;
+64         run;
+
+NOTE: There were 4 observations read from the data set WORK.M3.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

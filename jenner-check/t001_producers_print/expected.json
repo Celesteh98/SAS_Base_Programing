@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-16T09:45:44.480946Z",
+  "_captured_run_id": "r_99b272aea7ac4178af248482a0a461f6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.PRODUCERS has 10 observations and 5 variables.",
+    "NOTE: There were 10 observations read from the data set WORK.PRODUCERS.",
+    "NOTE: There were 6 observations read from the data set WORK.PRODUCERS."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

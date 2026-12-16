@@ -1,0 +1,86 @@
+                                                   The Jenner System            09:45 Wednesday, December 16, 2026     1
+
+                               Obs    type         code    airport     city        awards
+
+                                1     Air Force    AF1     Dover       Dover          3
+                                2     Air Force    AF2     Travis      Fairfiel       5
+                                3     Army         AR1     Bragg       Fayettev       2
+                                4     Army         AR2     Hood        Killeen        4
+                                5     Army         AR3     Lewis       Tacoma         1
+                                6     Marine       MR1     Pendleto    Oceansid       6
+                                7     Naval        NV1     Norfolk     Norfolk        7
+                                8     Naval        NV2     Pensacol    Pensacol       2
+
+
+                                                   The Jenner System            09:45 Wednesday, December 16, 2026     2
+
+                                            Obs    code    airport    awards
+
+                                             1     AF1     Dover         3
+                                             2     AF2     Travis        5
+
+
+                                                   The Jenner System            09:45 Wednesday, December 16, 2026     3
+
+                                  Obs    type    code    airport    city        awards
+
+                                   1     Army    AR1      Bragg     Fayettev       2
+                                   2     Army    AR2      Hood      Killeen        4
+                                   3     Army    AR3      Lewis     Tacoma         1
+
+
+                                                   The Jenner System            09:45 Wednesday, December 16, 2026     4
+
+                                                Obs    code    city
+
+                                                 1     MR1     Oceansid
+
+
+                                                   The Jenner System            09:45 Wednesday, December 16, 2026     5
+
+                                            Obs    type     code    airport
+
+                                             1     Naval    NV1     Norfolk
+                                             2     Naval    NV2     Pensacol
+
+
+                                                   The Jenner System            09:45 Wednesday, December 16, 2026     6
+
+                                                                                        Awards
+                          Obs    type         code    airport     city        awards      RT
+
+                           1     Air Force    AF1     Dover       Dover          3         3
+                           2     Air Force    AF2     Travis      Fairfiel       5         8
+                           3     Army         AR1     Bragg       Fayettev       2        10
+                           4     Army         AR2     Hood        Killeen        4        14
+                           5     Army         AR3     Lewis       Tacoma         1        15
+                           6     Marine       MR1     Pendleto    Oceansid       6        21
+                           7     Naval        NV1     Norfolk     Norfolk        7        28
+                           8     Naval        NV2     Pensacol    Pensacol       2        30
+
+
+                                                   The Jenner System            09:45 Wednesday, December 16, 2026     7
+
+                                                                                        Awards
+                          Obs    type         code    airport     city        awards      RT
+
+                           1     Air Force    AF1     Dover       Dover          3         3
+                           2     Air Force    AF2     Travis      Fairfiel       5         8
+                           3     Army         AR1     Bragg       Fayettev       2        10
+                           4     Army         AR2     Hood        Killeen        4        14
+                           5     Army         AR3     Lewis       Tacoma         1        15
+                           6     Marine       MR1     Pendleto    Oceansid       6        21
+                           7     Naval        NV1     Norfolk     Norfolk        7        28
+                           8     Naval        NV2     Pensacol    Pensacol       2        30
+
+
+                                                   The Jenner System            09:45 Wednesday, December 16, 2026     8
+
+                                                                    Total
+                                               Obs    type         Awards
+
+                                                1     Air Force       8
+                                                2     Army            7
+                                                3     Marine          6
+                                                4     Naval           9
+
