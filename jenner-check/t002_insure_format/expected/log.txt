@@ -1,0 +1,59 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data insure2;
+5           length Policy $ 6 Name $ 16 Company $ 10;
+6           input Policy $ Name & $16. Company $ BalanceDue;
+7           datalines;
+15         ;
+
+NOTE: The data set WORK.INSURE2 has 7 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16         proc print data=insure2;
+17         run;
+
+NOTE: There were 7 observations read from the data set WORK.INSURE2.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18         proc format;
+19          Value $Company 	'ACME' = 'Mutual'
+20         					'HOMELIFE'='Mutual'
+21         					'COVINGTON'= 'Stock'
+22         					'ESSENTIAL'= 'Stock'
+23         					'RELIABLE'= 'Stock'
+24         					OTHER= 'Other';
+25         run;
+NOTE: Format $COMPANY has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+26
+27         proc print data= insure2 LABEL;
+28          Title1 Color=blue HEIGHT=5 'Employee Insurance Information';
+29          Title2 Color=red Height=2 'Confidential';
+30          Footnote1 JUSTIFY=right 'Prepared on 6/25/2020';
+31          VAR Policy Name Company BalanceDue;
+32          LABEL Name= 'Employee Name'
+33          	   Company= 'Type of Insurance Company'
+34          	   BalanceDue= 'Remainding Balance';
+35          Format Company $Company.;
+36          Where BalanceDue>0;
+37         run;
+
+NOTE: There were 5 observations read from the data set WORK.INSURE2.
+      WHERE BalanceDue>0;
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_pilots_report",
+  "source_file": "Homework4.sas",
+  "source_blob_sha": "0e303e4de3c366193d82817a0fe9ece15bc0c7c9",
+  "source_commit": "f28460c3e44e52dcc1caa917b0efe94dd1d541bb",
+  "notes": "Homework4 Q1: PROC REPORT group/analysis with BREAK and RBREAK; data1.pilots replaced by a 9-row inline mock dataset; ODS LISTING FILE lines dropped"
+}

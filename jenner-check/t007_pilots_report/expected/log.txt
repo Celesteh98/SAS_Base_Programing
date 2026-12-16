@@ -1,0 +1,72 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data pilots;
+5           length JobCode $ 6 Gender $ 6;
+6           input JobCode $ Gender $ Salary;
+7           datalines;
+17         ;
+
+NOTE: The data set WORK.PILOTS has 9 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18         proc print data=pilots;
+19         run;
+
+NOTE: There were 9 observations read from the data set WORK.PILOTS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+20
+21         proc format;
+22         	value $jfmt Pilot1='PT1'
+23         			    Pilot2='PT2'
+24         			    Pilot3='PT3';
+25         	value $gfmt Female='F'
+26         			    Male='M';
+27         run;
+NOTE: Format $JFMT has been output.
+NOTE: Format $GFMT has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+28
+29         title 'List Report of Pilot Salaries';
+30         proc report data=pilots;
+31         	column jobcode gender salary;
+32         	define jobcode/group 'Job Title' format=$jfmt. width=10;
+33         	define gender/ group format=$gfmt. width=8;
+34         	define salary/ group 'Annual Salary' format=dollar8. width=15;
+35         run;
+
+NOTE: There were 9 observations read from the data set WORK.PILOTS.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+36
+37         title2 'Summary Report of Pilot Salaries';
+38         proc report data=pilots headline;
+39         	column jobcode gender salary;
+40         	define jobcode/group 'Job Title' format=$jfmt. width=10;
+41         	define gender/ group format=$gfmt. width=8;
+42         	define salary/analysis mean 'Mean Annual Salary' format=dollar12.2 width=21;
+43         	break after jobcode / summarize OL UL;
+44         	rbreak after / summarize UL;
+45         run;
+
+NOTE: There were 9 observations read from the data set WORK.PILOTS.
+NOTE: PROCEDURE REPORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

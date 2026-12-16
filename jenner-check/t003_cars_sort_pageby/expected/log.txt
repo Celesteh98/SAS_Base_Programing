@@ -1,0 +1,58 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data cars_in;
+5           set sashelp.cars(obs=40);
+6          run;
+NOTE: SASHELP.CARS is a stand-in: its values are generated, not the documented 2004 model-year data.
+
+NOTE: There were 40 observations read from the data set SASHELP.CARS.
+NOTE: The data set WORK.CARS_IN has 40 observations and 15 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+7
+8          proc sort data=cars_in out=work.cars;
+9          	by Type
+10         	descending Make
+11         	MSRP;
+12         run;
+NOTE: There were 40 observations read from the data set WORK.CARS_IN.
+NOTE: The data set WORK.CARS has 40 observations and 15 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+13
+14         proc print data=work.cars;
+15         run;
+
+NOTE: There were 40 observations read from the data set WORK.CARS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16         proc print data=work.cars label;
+17         	title1 'Cars';
+18         	by Type;
+19         	pageby Type;
+20         	id Type;
+21         	var Make Model MSRP MPG_CITY MPG_HIGHWAY;
+22         	format MSRP DOLLAR9.2;
+23         	label Type= 'Vehicle Type'
+24         		  Make= 'Manufacturer'
+25         		  MPG_City='City MPG'
+26         		  MPG_Highway='Highway MPG';
+27         run;
+
+NOTE: There were 40 observations read from the data set WORK.CARS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-16T09:45:44.480946Z",
+  "_captured_run_id": "r_5ee1230e6985406188c9db063a4e9950",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.PILOTS has 9 observations and 3 variables.",
+    "NOTE: There were 9 observations read from the data set WORK.PILOTS."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

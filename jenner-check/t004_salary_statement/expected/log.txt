@@ -1,0 +1,109 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data crew;
+5           input EmpID $ LastName $ Salary HireDate : date9.;
+6           format HireDate date9.;
+7           datalines;
+15         ;
+
+NOTE: The data set WORK.CREW has 7 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16         proc print data=crew;
+17         run;
+
+NOTE: There were 7 observations read from the data set WORK.CREW.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18
+19         data SalaryStatement;
+20            set crew;
+21            if Salary<= 39475 then TaxwithHeld =0.12*Salary;
+22            if 39476<= Salary <= 84200 then TaxWithHeld=0.22*Salary;
+23            if 84201 <= Salary <= 160725 then TaxWithHeld=0.24*Salary;
+24            if Salary >= 160726 then TaxWithHeld=0.32*Salary;
+25            Netpay= Salary - TaxWithHeld;
+26            keep Salary EmpID Salary NetPay;
+27            format Salary Netpay DOLLAR10.;
+28            title1 'Salary Statement';
+29         run;
+
+NOTE: There were 7 observations read from the data set WORK.CREW.
+NOTE: The data set WORK.SALARYSTATEMENT has 7 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+30
+31         proc print data=SalaryStatement noobs;
+32         run;
+
+NOTE: There were 7 observations read from the data set WORK.SALARYSTATEMENT.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+33
+34         data AnnualBonus;
+35         	set crew;
+36         	Bonus= Salary * 0.1;
+37         	HireWeekday=Weekday(HireDate);
+38         	label HireWeekday='Day of the Week Hired'
+39         		  LastName='Last Name';
+40         	keep HireWeekday LastName Bonus;
+41         run;
+
+NOTE: There were 7 observations read from the data set WORK.CREW.
+NOTE: The data set WORK.ANNUALBONUS has 7 observations and 3 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+42
+43         proc datasets library=work;
+44         	modify AnnualBonus;
+45         	label HireWeekday='Day of the Week Hired'
+46         		  LastName='Last Name';
+47         run;
+48         proc print data=AnnualBonus label;
+NOTE: 
+                       Directory
+
+       Libref             WORK
+       Engine             PARQUET
+       Physical Name      /tmp/work/r_d1613e610bf2439f9f4d2e6ad59a84e2/work/6676ecd7-5c94-4d13-8b14-48c160be3043
+       Filename           /tmp/work/r_d1613e610bf2439f9f4d2e6ad59a84e2/work/6676ecd7-5c94-4d13-8b14-48c160be3043
+
+       #    Name                             Member Type  File Size  Last Modified
+       --------------------------------------------------------------------------------
+       1    ANNUALBONUS                      DATA               3KB  12/16/2026 09:45:11
+       2    CREW                             DATA               4KB  12/16/2026 09:45:11
+       3    SALARYSTATEMENT                  DATA               3KB  12/16/2026 09:45:11
+
+NOTE: MODIFY was successful for WORK.ANNUALBONUS.DATA.
+NOTE: PROCEDURE DATASETS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+49         	format Bonus DOLLAR10.2;
+50         	title1 'Annual Bonus';
+51         run;
+
+NOTE: There were 7 observations read from the data set WORK.ANNUALBONUS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_insure_format",
+  "source_file": "Homework1.sas",
+  "source_blob_sha": "8f7fab41141e260de1cec8b30ebd78e576c8561e",
+  "source_commit": "f28460c3e44e52dcc1caa917b0efe94dd1d541bb",
+  "notes": "Homework1 part 2: PROC FORMAT with $Company and PROC PRINT; data1.insure2 replaced by a 7-row inline mock dataset"
+}

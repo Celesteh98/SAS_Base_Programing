@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_shoes_means_tabulate_freq",
+  "source_file": "Homework3.sas",
+  "source_blob_sha": "70151cfdc11b66848f36c9b5fd46eb2ec2c853c4",
+  "source_commit": "f28460c3e44e52dcc1caa917b0efe94dd1d541bb",
+  "notes": "Homework3 Q1/Q3: PROC CONTENTS/MEANS/TABULATE/FREQ with user formats; data1.shoes replaced by a 25-row inline mock dataset"
+}

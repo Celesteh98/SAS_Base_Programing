@@ -1,0 +1,128 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data shoes;
+5          	length Region $ 14 Product $ 15 Subsidiary $ 6;
+6          	input Region & $14. Product & $15. Subsidiary $ Stores Sales Inventory Returns;
+7          	datalines;
+33         ;
+34
+
+NOTE: The data set WORK.SHOES has 25 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+35         proc contents data=shoes;
+36         run;
+NOTE: PROCEDURE CONTENTS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+37
+38         proc means data=shoes;
+39         run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+40
+41         proc means data=shoes mean std sum maxdec=2;
+42         	var sales inventory returns;
+43         	class product;
+44         run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+45
+46         proc tabulate data=shoes;
+47         	class region product;
+48         	var sales;
+49         	tables product*sales*median;
+50         	table region;
+51         	format sales dollar10.2;
+52         run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+53
+54         proc tabulate data=shoes format=dollar10.2;
+55         	class region product;
+56         	var sales;
+57         	tables product*sales*median;
+58         	table region;
+59         run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+60
+61         proc tabulate data=shoes;
+62         	class region product;
+63         	var sales;
+64         	tables product*sales*f=dollar10.2*median;
+65         	table region;
+66         run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+67
+68         proc format;
+69         	value Sale
+70         			low-<100000 = 'Under 100k'
+71         			100000-200000= '$100k - $200k'
+72         			200000<-high= 'More than 200k';
+73         	value Return
+74         			low-<1000 = 'Under 1k'
+75         			1000-5000= '$1k - $5k'
+76         			5000<-high= 'More than 5k';
+77         run;
+NOTE: Format SALE has been output.
+NOTE: Format RETURN has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+78
+79         proc tabulate data=shoes;
+80         	class sales returns;
+81         	label sales='Ql Sales'
+82         		  Returns='Amount of Returns';
+83         	tables Sales all,Returns all;
+84         	format Sales Sale. Returns Return.;
+85         run;
+NOTE: PROCEDURE TABULATE used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+86
+87         proc freq data=shoes;
+88         tables region product;
+89         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+90
+91         proc freq data=shoes;
+92         tables region*product /nocum;
+93         run;
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
